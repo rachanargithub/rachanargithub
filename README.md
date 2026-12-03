@@ -29,7 +29,7 @@ In my work, I also got curious about the data behind systems, which led me to fo
 |--------|-------------|------|
 | [Static Code Analysis](#) | SonarQube analysis on boto3, Scrapy & Java projects | SonarQube, Python, Java |
 | [CI/CD Pipeline – Scaly Shop](#) | Full pipeline with Docker, Kubernetes, GCP & monitoring | GitLab CI, GKE, Prometheus, Grafana |
-| [NLP Text Classification](#) | Topic modelling and text classification project | Python, NLP, Jupyter |
+| [Weather report prediction and analysis(#) | analyze weather patterns, temperature variations, and rainfall trends through data visualization | Python, NLP, Jupyter |
 | [API Test Automation – To-Do App](#) | API tests with Postman for a To-Do application | Postman, REST API |
 
 
