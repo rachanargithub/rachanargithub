@@ -9,7 +9,7 @@
 
 ## 🚀 About Me
 
-Software engineer with 5 years of experience in **automation testing & QA**, currently working into **data engineering and AI/ML**. 
+Software engineer with 5 years of experience in **automation testing & QA**, and worked into **data engineering and AI/ML**. 
 Hands-on experience with Databricks and Python through my thesis at Volvo Penta, and DevOps skills built through Chalmers coursework.
 In my work, I also got curious about the data behind systems, which led me to focus more on data related work. I enjoy solving problems, working with data, and thinking analytically. Completed my Master's thesis at **Volvo Penta**, where I analyse large-scale engine field test datasets using Python, Databricks, and machine learning.
 
